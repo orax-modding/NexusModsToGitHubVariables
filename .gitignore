@@ -1,0 +1,10 @@
+# Local virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ruff_cache/
+
+# Local logs
+*.log

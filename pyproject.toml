@@ -1,0 +1,11 @@
+[project]
+name = "nexusmods-to-github-variables"
+version = "0.1.0"
+description = "Write a TOML file of GitHub Actions variables from the Nexus Mods mods of one user and sync them to GitHub."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pygithub>=2.11.0",
+    "requests",
+    "tomli-w",
+]
